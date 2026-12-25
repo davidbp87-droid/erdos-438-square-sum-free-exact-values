@@ -1,0 +1,178 @@
+Running HiGHS 1.2.0 [date: 2021-07-09, git hash: n/a]
+Copyright (c) 2022 ERGO-Code under MIT licence terms
+Presolving model
+463 rows, 142 cols, 1841 nonzeros
+410 rows, 142 cols, 1763 nonzeros
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   410 rows
+   142 cols (142 binary, 0 integer, 0 implied int., 0 continuous)
+   1763 nonzeros
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+     Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -72             inf                  inf        0      0      0         0     0.1s
+ S       0       0         0   0.00%   -72             -1              7100.00%        0      0      0         0     0.1s
+ R       0       0         0   0.00%   -62.5           -2              3025.00%        0      0      0       279     0.1s
+ C       0       0         0   0.00%   -60.51612903    -3              1917.20%      541     15      0       459     0.6s
+ S       0       0         0   0.00%   -58.59904563    -4              1364.98%     4528     52      0      1130     4.4s
+ S       0       0         0   0.00%   -58.59904563    -5              1071.98%     4528     52      0      1130     4.5s
+ S       0       0         0   0.00%   -58.59904563    -7               737.13%     4528     52      0      1130     4.5s
+ S       0       0         0   0.00%   -58.59904563    -8               632.49%     4528     52      0      1130     4.5s
+ H       0       0         0   0.00%   -58.59904563    -37               58.38%     4528     52      0      1130     4.5s
+ H       0       0         0   0.00%   -58.59904563    -38               54.21%     4529     52      1      1130     4.6s
+ H       0       0         0   0.00%   -58.59904563    -39               50.25%     4530     52      2      1130     4.6s
+ L       0       0         0   0.00%   -58.59904563    -49               19.59%     4540     33     23      1818     6.8s
+         9       0         1   0.39%   -58.59904563    -49               19.59%     4541     33     39     25697    17.6s
+        23       0        10   6.25%   -58.59904563    -49               19.59%     4579     33    245     43729    23.0s
+ B      23       0        10   6.25%   -58.59904563    -51               14.90%     4579     33    245     43729    23.9s
+ T      37       0        17  22.66%   -58.59904563    -52               12.69%     4615     33    393     58842    27.4s
+ B      39       0        19  25.00%   -58.59904563    -53               10.56%     4626     33    413     60307    29.2s
+       150       4        71  70.90%   -58.38295566    -53               10.16%     5360     38    704     77517    34.2s
+ T     167       3        79  73.93%   -58.38295566    -54                8.12%     5368     38    747     78098    34.5s
+       259       0       127  96.88%   -55.5           -54                2.78%     5686     31    940     84453    39.6s
+
+Solving report
+  Status            Optimal
+  Primal bound      -54
+  Dual bound        -54
+  Gap               0%
+  Solution status   feasible
+                    -54 (objective)
+                    0 (bound viol.)
+                    8.881784197e-16 (int. viol.)
+                    0 (row viol.)
+  Timing            39.59 (total)
+                    0.07 (presolve)
+                    0.00 (postsolve)
+  Nodes             260
+  LP iterations     84482 (total)
+                    68135 (strong br.)
+                    940 (separation)
+                    4305 (heuristics)
+RESULT2 {"N": 150, "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "time": 39.59, "edges": 500, "rows": 515, "obj": 54, "set": [13, 15, 17, 30, 38, 40, 42, 44, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 74, 76, 78, 80, 82, 84, 86, 88, 90, 92, 94, 96, 97, 101, 103, 105, 107, 109, 111, 113, 115, 117, 119, 121, 123, 130, 132, 134, 136, 138, 140, 142, 144, 146, 148, 150]}
+Running HiGHS 1.2.0 [date: 2021-07-09, git hash: n/a]
+Copyright (c) 2022 ERGO-Code under MIT licence terms
+Presolving model
+582 rows, 166 cols, 2326 nonzeros
+512 rows, 166 cols, 2224 nonzeros
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   512 rows
+   166 cols (166 binary, 0 integer, 0 implied int., 0 continuous)
+   2224 nonzeros
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+     Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -84             inf                  inf        0      0      0         0     0.1s
+ S       0       0         0   0.00%   -84             -1              8300.00%        0      0      0         0     0.2s
+ R       0       0         0   0.00%   -72             -2              3500.00%        0      0      0       343     0.2s
+ C       0       0         0   0.00%   -70.9           -3              2263.33%      297     17      0       500     0.7s
+ S       0       0         0   0.00%   -68.03057543    -4              1600.76%     4813     54      0      1363     5.3s
+ S       0       0         0   0.00%   -68.03057543    -6              1033.84%     4813     54      0      1363     5.3s
+ S       0       0         0   0.00%   -68.03057543    -7               871.87%     4813     54      0      1363     5.3s
+ S       0       0         0   0.00%   -68.03057543    -8               750.38%     4813     54      0      1363     5.3s
+ S       0       0         0   0.00%   -68.03057543    -9               655.90%     4813     54      0      1363     5.4s
+ S       0       0         0   0.00%   -68.03057543    -10              580.31%     4813     54      0      1363     5.4s
+ S       0       0         0   0.00%   -68.03057543    -12              466.92%     4813     54      0      1363     5.4s
+ L       0       0         0   0.00%   -68.03057543    -43               58.21%     4813     54      0      1363     5.5s
+ L       0       0         0   0.00%   -68.03057543    -51               33.39%     4813     43      0      1871     7.7s
+        13       0         1   0.02%   -68.03057543    -51               33.39%     4814     43     23     37557    19.0s
+ B      28       0        10   0.29%   -68.03057543    -52               30.83%     4866     43    340     50591    22.1s
+ T      80       0        35   0.60%   -68.03057543    -53               28.36%     4929     43    563     59906    23.8s
+ L     100       8        45   0.71%   -67.79578894    -54               25.55%     5195     45    618     60482    27.7s
+ T     100       5        45   1.56%   -67.79578894    -59               14.91%     5195     45    618     66770    29.2s
+       185       5        85  10.45%   -67.79578894    -59               14.91%     5267     45    935     88454    34.2s
+ T     199       4        93  12.50%   -67.79578894    -61               11.14%     5275     45    951     89096    34.6s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+     Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+       360       8       170  47.97%   -67.79578894    -61               11.14%     5261     44   1288     97945    40.2s
+       561      10       270  78.30%   -67.79578894    -61               11.14%     5223     50   1694    108191    45.9s
+       842      13       409  88.67%   -66.66203051    -61                9.28%     5768     53   2248    125303    51.1s
+ T     896       5       436  94.60%   -66.66203051    -62                7.52%     5795     53   2352    127928    51.6s
+
+Solving report
+  Status            Optimal
+  Primal bound      -62
+  Dual bound        -62
+  Gap               0%
+  Solution status   feasible
+                    -62 (objective)
+                    0 (bound viol.)
+                    2.50577336658e-13 (int. viol.)
+                    0 (row viol.)
+  Timing            54.57 (total)
+                    0.08 (presolve)
+                    0.00 (postsolve)
+  Nodes             1020
+  LP iterations     135919 (total)
+                    75602 (strong br.)
+                    2905 (separation)
+                    9864 (heuristics)
+RESULT2 {"N": 175, "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "time": 54.58, "edges": 631, "rows": 647, "obj": 62, "set": [3, 7, 11, 15, 16, 19, 23, 27, 28, 31, 35, 39, 43, 44, 47, 51, 52, 55, 59, 60, 63, 67, 68, 71, 75, 79, 80, 83, 87, 88, 91, 95, 96, 99, 103, 104, 107, 111, 112, 115, 119, 120, 123, 124, 127, 131, 135, 139, 140, 143, 147, 148, 151, 155, 156, 159, 163, 164, 167, 171, 172, 175]}
+Running HiGHS 1.2.0 [date: 2021-07-09, git hash: n/a]
+Copyright (c) 2022 ERGO-Code under MIT licence terms
+Presolving model
+710 rows, 190 cols, 2847 nonzeros
+615 rows, 190 cols, 2708 nonzeros
+Objective function is integral with scale 1
+
+Solving MIP model with:
+   615 rows
+   190 cols (190 binary, 0 integer, 0 implied int., 0 continuous)
+   2708 nonzeros
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+     Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+         0       0         0   0.00%   -94             inf                  inf        0      0      0         0     0.0s
+ S       0       0         0   0.00%   -94             -1              9300.00%        0      0      0         0     0.1s
+ R       0       0         0   0.00%   -80.5           -2              3925.00%        0      0      0       411     0.1s
+ C       0       0         0   0.00%   -79.75          -3              2558.33%      286     13      0       534     0.3s
+ S       0       0         0   0.00%   -78.19443779    -5              1463.89%     5076     46      0      1303     3.4s
+ S       0       0         0   0.00%   -78.19443779    -6              1203.24%     5076     46      0      1303     3.4s
+ S       0       0         0   0.00%   -78.19443779    -7              1017.06%     5076     46      0      1303     3.4s
+ S       0       0         0   0.00%   -78.19443779    -8               877.43%     5076     46      0      1303     3.4s
+ S       0       0         0   0.00%   -78.19443779    -9               768.83%     5076     46      0      1303     3.4s
+ S       0       0         0   0.00%   -78.19443779    -11              610.86%     5076     46      0      1303     3.4s
+ L       0       0         0   0.00%   -78.19443779    -47               66.37%     5076     46      0      1303     3.4s
+ L       0       0         0   0.00%   -78.19443779    -56               39.63%     5066     35      0      1981     5.1s
+        17       0         1   0.00%   -78.19443779    -56               39.63%     5067     35     29     41916    13.8s
+ T      17       0         1   0.00%   -78.19443779    -57               37.18%     5067     35     29     41916    13.8s
+ B      18       0         2   0.01%   -78.19443779    -58               34.82%     5068     35     56     41919    13.8s
+ L      19      10         2   0.05%   -77.9709506     -60               29.95%     5381     38     79     41961    16.4s
+ T      19       3         2   6.25%   -77.9709506     -70               11.39%     5381     38     79     46519    21.9s
+       102       3        41  28.52%   -77.9709506     -70               11.39%     5436     38    300    106536    27.2s
+       326       9       150  46.77%   -77.51373934    -70               10.73%     5638     42    747    121267    32.3s
+       657      14       314  52.08%   -75.93333333    -70                8.48%     4895     32   1397    139071    37.3s
+
+        Nodes      |    B&B Tree     |            Objective Bounds              |  Dynamic Constraints |       Work      
+     Proc. InQueue |  Leaves   Expl. | BestBound       BestSol              Gap |   Cuts   InLp Confl. | LpIters     Time
+
+       809       7       393  73.35%   -75.93333333    -70                8.48%     4111     26   1656    151842    42.4s
+
+Solving report
+  Status            Optimal
+  Primal bound      -70
+  Dual bound        -70
+  Gap               0%
+  Solution status   feasible
+                    -70 (objective)
+                    0 (bound viol.)
+                    6.66133814775e-14 (int. viol.)
+                    0 (row viol.)
+  Timing            44.61 (total)
+                    0.01 (presolve)
+                    0.00 (postsolve)
+  Nodes             903
+  LP iterations     159734 (total)
+                    98797 (strong br.)
+                    2795 (separation)
+                    8831 (heuristics)
+RESULT2 {"N": 200, "status": 0, "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)", "time": 44.61, "edges": 771, "rows": 788, "obj": 70, "set": [1, 5, 9, 13, 17, 21, 25, 26, 29, 33, 34, 37, 41, 42, 45, 46, 49, 53, 57, 61, 62, 65, 69, 70, 73, 77, 78, 81, 85, 86, 89, 90, 93, 94, 97, 101, 105, 109, 113, 114, 117, 121, 122, 125, 129, 130, 133, 137, 138, 141, 145, 146, 149, 153, 157, 158, 161, 165, 169, 173, 174, 177, 181, 182, 185, 189, 190, 193, 197, 198]}
