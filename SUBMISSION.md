@@ -16,4 +16,10 @@
 - **Proposed repository:** `erdos-438-square-sum-free-exact-values`
 - **Date:** 2026-12-25
 
+**Follow-up (2026-12-26).** Each upper bound now has an exact,
+independently checkable branch-and-bound certificate (`cert_<N>.txt.gz`,
+checked by `check_cert438.py` with negative controls), so the exact values
+no longer rest on a solver's dual bound. See `FOLLOWUP.md`. Still a PARTIAL
+finite result; not a complete solution and not prize-eligible.
+
 Package: https://github.com/davidbp87-droid/erdos-438-square-sum-free-exact-values

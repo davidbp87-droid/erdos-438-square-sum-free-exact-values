@@ -74,9 +74,33 @@ primal bound = dual bound (gap 0%) at each N: N=150 in 36.2 s (500 edges,
   `verify438.py` plus a fresh `solve438.py 71` run were executed there
   (see commit history / run instructions below).
 
-Caveat: exactness of the upper bounds rests on HiGHS's branch-and-bound
-dual bound in two independently coded formulations; no independently
-checkable proof certificate (e.g. DRAT) is included.
+- **Checkable upper-bound certificates (added 2026-12-26).** The original
+  version rested exactness of the upper bounds on HiGHS's dual bound; the
+  reviewer's independent method reproduced only a(126). Each upper bound
+  now has an exact, independently checkable certificate
+  `cert_<N>.txt.gz`: a branch-and-bound tree for the maximum-independent-set
+  problem in which every forced take is a vertex of degree ≤ 1 (some
+  maximum independent set contains it), branching is include/exclude a
+  vertex, and every leaf is closed by a partition of the remaining
+  vertices into cliques (an independent set meets each clique at most
+  once). `check_cert438.py` (pure Python 3) replays the tree, re-verifies
+  every forced take and branching step, rebuilds and verifies the clique
+  partition at each leaf itself, and checks the bound:
+  a(150) ≤ 54 (79,057 nodes), a(175) ≤ 62 (418,709 nodes),
+  a(200) ≤ 70 (921,355 nodes). Negative controls
+  (`python3 check_cert438.py --selftest cert_150.txt.gz 150 54`): a
+  truncated certificate, an extra node, branching on a forbidden vertex,
+  and the same certificate with target 53 are all rejected. Together with
+  the exhibited sets (lower bounds, checked by `verify438.py`) this makes
+  the three exact values checkable without trusting any solver.
+  A SAT/DRAT route was tried first and did not close in the time budget:
+  CaDiCaL on the edge-clause + cardinality encoding of "independent set of
+  size 55" at N=150 timed out at 60 s for each of the sequential-counter,
+  totalizer, cardinality-network and mtotalizer encodings (90 s with
+  sliding-window constraints added), as did Kissat/MapleCM (75 s) and
+  native-cardinality Minicard/Gluecard (120 s); hence the equivalent
+  branch-and-bound certificate above instead of a DRAT proof. See
+  `FOLLOWUP.md`.
 
 ## Novelty check (2026-12-25)
 
@@ -108,10 +132,18 @@ relabelled as independent confirmations.
 - `second438.py` — strengthened second formulation, same usage.
 - `verify438.py` — set verifier + negative controls:
   `python3 verify438.py` (reads `data/`).
+- `cert_150.txt.gz`, `cert_175.txt.gz`, `cert_200.txt.gz` — upper-bound
+  branch-and-bound certificates (see above).
+- `check_cert438.py` — independent certificate checker:
+  `python3 check_cert438.py cert_150.txt.gz 150 54 cert_175.txt.gz 175 62 cert_200.txt.gz 200 70`
+  and `--selftest` negative controls.
+- `gen_cert438.c` — certificate generator (not needed for checking):
+  `cc -O2 -o gen_cert438 gen_cert438.c -lm && ./gen_cert438 150 54 cert_150.txt`.
 - `data/` — result JSONs (primary and second formulation).
 - `logs/` — HiGHS logs for the N=175/200 primary runs and the second
   formulation runs.
-- `SHA256SUMS` — SHA-256 hashes of the code, data and logs.
+- `FOLLOWUP.md` — response to the reviewer's PARTIAL verdict.
+- `SHA256SUMS` — SHA-256 hashes of the code, data, logs and certificates.
 
 ## Disclosure
 
